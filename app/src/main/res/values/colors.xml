@@ -1,0 +1,7 @@
+<resources>
+    <color name="primary">#C2185B</color>
+    <color name="primary_dark">#880E4F</color>
+    <color name="white">#FFFFFF</color>
+    <color name="panic">#D32F2F</color>
+    <color name="safe">#2E7D32</color>
+</resources>

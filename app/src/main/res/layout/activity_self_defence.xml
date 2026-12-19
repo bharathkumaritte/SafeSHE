@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:layout_width="match_parent" android:layout_height="match_parent">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:padding="20dp">
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Self defence" android:textColor="@color/primary" android:textSize="24sp" android:textStyle="bold" />
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="12dp" android:lineSpacingExtra="4dp" android:textSize="16sp"
+            android:text="Awareness and escape come first.\n\n&#8226; Trust your instincts; leave a situation that feels wrong.\n&#8226; Stay in well-lit, busy areas and keep your phone charged.\n&#8226; Share your live location with someone you trust when travelling at night.\n&#8226; Keep your head up and avoid headphones in isolated places.\n&#8226; If grabbed: make noise (shout &quot;Fire!&quot; or &quot;Back off!&quot;), draw attention and run toward people.\n&#8226; Target vulnerable points: palm-heel strike to the nose, knee to the groin, stomp on the foot, strike the eyes or throat.\n&#8226; To break a wrist grab, twist toward the attacker's thumb (the weak point) and pull away sharply.\n&#8226; Use the SafeSHE siren (shake phone 3 times) or PANIC button as early as you can.\n\nA short class with a certified trainer will teach you far more than any app." />
+        <Button android:id="@+id/btnVideos" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="16dp" android:text="Watch tutorial videos" />
+    </LinearLayout>
+</ScrollView>

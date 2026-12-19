@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical" android:padding="20dp">
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:text="SMS alerts" android:textColor="@color/primary" android:textSize="24sp" android:textStyle="bold" />
+    <EditText android:id="@+id/etMessage" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:layout_marginTop="16dp" android:hint="Alert message" android:inputType="textMultiLine" />
+    <EditText android:id="@+id/etInterval" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:hint="Send location every N seconds (10-600)" android:inputType="number" />
+    <Button android:id="@+id/btnSave" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:layout_marginTop="12dp" android:text="Save" />
+    <TextView android:id="@+id/tvPreview" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:layout_marginTop="20dp" android:background="#F5F5F5" android:padding="12dp" />
+</LinearLayout>
